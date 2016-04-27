@@ -15,3 +15,14 @@
 Booth ways will allow to interact with SVG's elements   
 we can also use `<img>` tag, but it won't be interactive   
 
+**Use `document.getElementById("myPath")` to get it**
+
+    var svg=document.GetElementById("myPath");
+
+easiest manipulations are `style` manipulations, these are common for all DOM elements:
+
+    svg.style.stroke="orange";
+
+
+      
+
