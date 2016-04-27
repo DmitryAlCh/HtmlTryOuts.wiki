@@ -1,9 +1,17 @@
-# welcome to SVG basic's page
-##(could grow into tutorial some day)
+###While figuring out SVG basics for myself, got some info.
+*There are couple of ways to add SVG in HTML<br>
+1 directly inserting SVG inside Html markup:
 
-1 How to add an SVG to html  
-1.1 directly inserting svg's code in html text like this:   
+    <svg id="mySvg" height="300" width="300" xmlns="http://www.w3.org/2000/svg">
+     <path id="myPath" d="M150 50 L250 250 L50 250 Z" stroke-width="2" stroke="black"></path>
+    </svg>    
+    
+2 indirectly inserting, as an object:
 
-1.2 indirectly as a separate file, using *    <object>* tag:
+    <body>
+    <object id="mySvg" data="myImage.svg" type="image/svg+xml"></object>
+    </body>
 
-1.3 indirectly and Bad
+Booth ways will allow to interact with SVG's elements   
+we can also use `<img>` tag, but it won't be interactive   
+
