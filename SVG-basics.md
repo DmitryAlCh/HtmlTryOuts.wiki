@@ -22,6 +22,7 @@ we can also use `<img>` tag, but it won't be interactive
 easiest manipulations are `style` manipulations, these are common for all DOM elements:
 
     svg.style.stroke="orange";
+    svg.style.fill="blue";
 
 
       
