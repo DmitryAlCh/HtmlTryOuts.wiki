@@ -1,5 +1,5 @@
 ###While figuring out SVG basics for myself, got some info.
-*There are couple of ways to add SVG in HTML<br>
+**There are couple of ways to add SVG in HTML**<br>
 1 directly inserting SVG inside Html markup:
 
     <svg id="mySvg" height="300" width="300" xmlns="http://www.w3.org/2000/svg">
