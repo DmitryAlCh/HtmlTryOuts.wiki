@@ -1,4 +1,4 @@
-###While figuring out SVG basics for myself, got some info.
+###Some ideas on SVG.
 **There are couple of ways to add SVG in HTML**<br>
 1 directly inserting SVG inside Html markup:
 
