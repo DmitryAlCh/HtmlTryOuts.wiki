@@ -33,6 +33,16 @@ As for editing the path element `d` itself, `setAtrribute` works fine:
 
     svg.setAttribute("d","M10 10 L10 280 L140 280 Z);
 
+**Svg transformations via `transform`**
 
+    <polygon points="100 200,150 100,200 200"
+     transform="rotate(135 150 100)">
+    </polygon>
+
+`rotate` take 3 arguments:
++ angle of rotation in degrees (135)
++ X coordinate of rotation axis (150)
++ Y coordinate of rotation axis(100)
+If X and Y coordinates are missing, rotation will occur around parent SVG 0,0 point.
       
 
